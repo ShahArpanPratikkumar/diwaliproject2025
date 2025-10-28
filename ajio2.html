@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Category Menu</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  margin: 20px;
+}
+
+.menu-container {
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+}
+
+.shop-by {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.shop-by p {
+  font-weight: bold;
+  color: #888;
+}
+
+.shop-by button {
+  border: none;
+  background: none;
+  font-weight: bold;
+  padding: 5px 10px;
+  cursor: pointer;
+  color: #333;
+}
+
+.shop-by .active {
+  border-bottom: 2px solid #333;
+}
+
+.menu-columns {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.col {
+  flex: 1;
+  min-width: 200px;
+}
+
+.col h3 {
+  font-size: 14px;
+  color: #222;
+  margin-top: 10px;
+  margin-bottom: 6px;
+}
+
+.col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px 0;
+}
+
+.col ul li {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+.col ul li:hover {
+  text-decoration: underline;
+}
+
+.new, .hot {
+  background-color: #ff5252;
+  color: white;
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 3px;
+  margin-left: 4px;
+}
+
+.hot {
+  background-color: gold;
+  color: #333;
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="menu-container">
+    <div class="shop-by">
+      <p>Shop By:</p>
+      <button class="active">CATEGORIES</button>
+      <button>BRANDS</button>
+    </div>
+
+    <div class="menu-columns">
+      <div class="col">
+        <h3>CLOTHING</h3>
+        <h3>FOOTWEAR</h3>
+        <h3>ACCESSORIES</h3>
+        <h3>ALL THATS NEW</h3>
+        <ul>
+          <li>Clothing</li>
+          <li>Footwear</li>
+          <li>Accessories</li>
+        </ul>
+        <h3>AJIO GLOBAL</h3>
+        <h3>PLUS SIZE</h3>
+        <h3>NIGHT & LOUNGEWEAR</h3>
+        <h3>GROOMING <span class="new">NEW</span></h3>
+        <h3>ETHNIC & FESTIVE <span class="hot">HOT</span></h3>
+        <ul>
+          <li>Kurtas And Shirts</li>
+          <li>Nehru Jackets</li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h3>WESTERN WEAR</h3>
+        <ul>
+          <li>Jackets & Coats</li>
+          <li>Jeans</li>
+          <li>Shirts</li>
+          <li>Shorts & 3/4ths</li>
+          <li>Sweatshirts & Hoodies</li>
+          <li>Track Pants</li>
+          <li>Trousers & Pants</li>
+          <li>T-Shirts</li>
+        </ul>
+
+        <h3>FOOTWEAR</h3>
+        <ul>
+          <li>Casual Shoes</li>
+          <li>Flip-Flops & Slippers</li>
+          <li>Formal Shoes</li>
+          <li>Sandals</li>
+          <li>Sneakers</li>
+          <li>Sports Shoes</li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h3>ACCESSORIES</h3>
+        <ul>
+          <li>Backpacks</li>
+          <li>Bags & Wallets</li>
+          <li>Belts</li>
+          <li>Caps & Hats</li>
+          <li>Fashion Accessories</li>
+          <li>Luggage & Trolleys</li>
+          <li>Socks</li>
+          <li>Sunglasses & Frames</li>
+          <li>Watches</li>
+        </ul>
+
+        <h3>PRECIOUS JEWELLERY</h3>
+        <ul>
+          <li>Gold And Silver Coins</li>
+          <li>Gold And Diamond Jewellery</li>
+          <li>Silver Jewellery</li>
+        </ul>
+
+        <h3>INNERWEAR</h3>
+        <ul>
+          <li>Briefs</li>
+          <li>Trunks & Boxers</li>
+          <li>Vests</li>
+        </ul>
+      </div>
+
+      <div class="col">
+        <h3>FEATURED</h3>
+        <ul>
+          <li>Bags Under 1499</li>
+          <li>Footwear Under 1499</li>
+          <li>Jeans Under 1199</li>
+          <li>Shorts & 3/4ths Under 699</li>
+        </ul>
+
+        <h3>FESTIVE EDITS</h3>
+        <ul>
+          <li>Diwali Kurta</li>
+          <li>Dhotis</li>
+          <li>Readymade Dhotis</li>
+          <li>Ramraj Dhotis</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

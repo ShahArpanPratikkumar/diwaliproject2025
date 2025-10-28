@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AJIO Login Popup</title>
+  <style>
+    
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f6f6f6;
+}
+
+.background {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#openModal {
+  padding: 10px 20px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+  background-color: white;
+  padding: 40px 30px;
+  border-radius: 5px;
+  width: 350px;
+  position: relative;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+
+.close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 22px;
+  cursor: pointer;
+  color: #666;
+}
+
+.close:hover {
+  color: black;
+}
+
+
+.modal-content h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #222;
+}
+
+
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 25px;
+}
+
+
+.continue-btn {
+  width: 100%;
+  background-color: #a57a2c; /* Gold-like AJIO color */
+  color: white;
+  border: none;
+  padding: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.continue-btn:hover {
+  background-color: #8b6524;
+}
+
+
+.terms {
+  font-size: 12px;
+  color: #555;
+  margin-top: 15px;
+}
+
+.terms a {
+  color: #0044cc;
+  text-decoration: none;
+}
+
+.terms a:hover {
+  text-decoration: underline;
+}
+
+.required {
+  color: red;
+}
+
+  </style>
+</head>
+<body>
+
+  <div class="background">
+    <button id="openModal">Sign In / Join AJIO</button>
+  </div>
+
+  
+  <div class="modal" id="loginModal">
+    <div class="modal-content">
+      <span class="close" id="closeModal">&times;</span>
+      <h2>Welcome to AJIO</h2>
+      <p>Enter Mobile Number <span class="required">*</span></p>
+
+      <input type="text" placeholder="Enter your mobile number">
+
+      <button class="continue-btn">CONTINUE</button>
+
+      <p class="terms">
+        By Signing In, I agree to 
+        <a href="#">Terms & Conditions</a> and 
+        <a href="#">Privacy Policy</a>
+      </p>
+    </div>
+  </div>
+
+   <script>
+    
+    const modal = document.getElementById("loginModal");
+    const openBtn = document.getElementById("openModal");
+    const closeBtn = document.getElementById("closeModal");
+
+    openBtn.onclick = () => modal.style.display = "flex";
+    closeBtn.onclick = () => modal.style.display = "none";
+    window.onclick = e => { if (e.target === modal) modal.style.display = "none"; };
+  </script> 
+
+</body>
+</html>

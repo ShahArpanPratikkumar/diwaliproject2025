@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AJIO Header Clone</title>
+ <style>
+    /* Basic Styles */
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Header Container */
+.ajio-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Logo */
+.logo h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #222;
+  margin: 0;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #333;
+  font-size: 15px;
+  position: relative;
+}
+
+.nav-links a:hover {
+  color: #000;
+  border-bottom: 2px solid #000;
+  padding-bottom: 2px;
+}
+
+/* Right Section */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  padding: 5px 12px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  padding: 5px;
+  width: 150px;
+}
+
+.search-bar i {
+  color: #555;
+  cursor: pointer;
+}
+
+
+.account-links {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  font-size: 12px;
+}
+
+.account-links a {
+  text-decoration: none;
+  color: #000;
+}
+
+.account-links a:hover {
+  text-decoration: underline;
+}
+
+
+.lux-btn {
+  background-color: #000;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.lux-btn:hover {
+  background-color: #222;
+}
+
+
+.icons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+  color: #333;
+  cursor: pointer;
+}
+
+.icons i:hover {
+  color: #000;
+}
+
+.img{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+
+.img2{
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+
+
+@media (max-width: 900px) {
+  .ajio-header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .right-section {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search-bar input {
+    width: 120px;
+  }
+}
+
+ </style>
+  <script src="https://kit.fontawesome.com/a81368914c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  
+  <header class="ajio-header">
+    <div class="logo">
+      <h1>AJIO</h1>
+    </div>
+
+    <nav class="nav-links">
+      <a href="ajio2.html">MEN</a>
+      <a href="ajio2.html">WOMEN</a>
+      <a href="#">KIDS</a>
+      <a href="#">BEAUTY</a>
+      <a href="#">HOME & KITCHEN</a>
+    </nav>
+
+    <div class="right-section">
+      <div class="search-bar">
+        <input type="text" placeholder="Search AJIO" />
+        <i class="fas fa-search"></i>
+      </div>
+
+      <div class="account-links">
+        <a href="ajiologin.html">Sign In / Join AJIO</a>
+        <a href="#">Customer Care</a>
+      </div>
+
+      <button class="lux-btn">Visit AJIOLUXE</button>
+
+      <div class="icons">
+        <i class="far fa-heart"></i>
+        <i class="fas fa-shopping-bag"></i>
+        
+      </div>
+     
+    </div>
+  </header>
+
+  <br>
+    <div class="img">
+       <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgkMfIrq6JUfuGyV2-P2GS7TS032h54_2-CQ&s" width="1200px">
+    </div>
+    <br>
+    <div class="img2">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDqLvRQde_qN0-1HK0TMXTpFyTfPDNCPDx2Q&s" width="1200px">
+    </div>
+</body>
+</html>
